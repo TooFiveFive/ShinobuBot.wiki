@@ -1,4 +1,4 @@
-# SHINOBU BOT wiki
+# SHINOBU BOT wiki:
 ## Basic Commands:
 _Type **s!** followed by:_
 * profile
