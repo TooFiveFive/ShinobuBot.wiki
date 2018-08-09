@@ -1,0 +1,1 @@
+# Customized for ANIME HAVEN discord server. Use this code to learn disocrd.go or golang.
